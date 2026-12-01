@@ -71,3 +71,30 @@
   .proj section { padding: 2rem 6vw; }
   .proj-nav { padding: 2rem 6vw 3rem; }
 }
+
+/* ---------- Design decisions ---------- */
+.design-item {
+  position: relative;
+  background: var(--bg-2);
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--accent);
+  padding: 1.5rem 1.5rem 1rem;
+  margin-bottom: 1.5rem;
+}
+.design-item .num {
+  font-family: var(--mono); font-size: 0.8rem; color: var(--accent);
+  letter-spacing: 0.1em;
+}
+.design-item h3 { margin: 0.3rem 0 1rem; font-size: 1.1rem; color: var(--text); }
+.design-item p { max-width: 70ch; }
+.lbl {
+  display: block; margin-bottom: 0.2rem;
+  font-family: var(--mono); font-size: 0.7rem; letter-spacing: 0.1em;
+  text-transform: uppercase; color: var(--accent-2);
+}
+.status {
+  display: inline-block; margin-left: 0.6rem; vertical-align: middle;
+  font-family: var(--mono); font-size: 0.65rem; letter-spacing: 0.08em;
+  text-transform: uppercase; color: var(--accent);
+  border: 1px solid var(--accent); padding: 0.1rem 0.5rem;
+}
