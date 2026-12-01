@@ -84,22 +84,46 @@ As part of York University's team, I lead the design and integration of the stee
           <div class="ph" data-label="Full Toboggan assembly">
            <img src="images/tbogAssembly.png" alt="Toboggan Assembly CAD"> 
           </div>
-          <figcaption class="caption">Steering mechanism integrated into the steel chassis in SolidWorks to verify mounting points and component clearances.</figcaption>
+          <figcaption class="caption">Early-stage SolidWorks integration of the steering assembly within the toboggan frame (currently being updated to reflect the finalized dual bell-crank geometry modeled in Linkage).</figcaption>
         </figure>
       </div>
     </section>
 
     <section class="prose reveal">
-      <p class="tag">// RESULTS</p>
-      <h2>Outcome</h2>
-      <p>[What did the scans contribute? Only include what you're allowed to share publicly, and check with your supervisor if unsure.]</p>
+      <p class="tag">// PROCESS</p>
+      <h2>Design Process & Technical Work</h2>
+      <p>Several steering configurations, including rack-and-pinion and pitman arm were evaluated before selecting a bell-crank mechanism. To guide the selection, I led the team in developing a weighted decision matrix that scored each concept against key engineering criteria: steering precision, mechanical advantage, packaging constraints, manufacturing complexity, and cost.
+The selected dual bell-crank system transfers rotational input from the central steering shaft through intermediate links to a pair of frame-mounted bell-cranks, redirecting the force laterally through tie rods to articulate the front skis.
+
+To refine the geometry, I modeled the linkage kinematics in Linkage before building the full 3D assembly in SolidWorks. Key design considerations included tuning the steering ratio via the bell-crank arm lengths and eliminating Ackermann geometry to achieve parallel steering. By positioning the tie-rod attachment points toward the outside of the skis, we kept the steering arms and tie rods perpendicular rather than angled inward, preventing uneven ski scrubbing and maintaining directional stability on snow. 
+Because a concrete toboggan relies on sliding dynamics and wide, flat skis rather than high-friction tires, parallel steering prevented uneven ski scrubbing and improved directional stability during turns. Validating the assembly in SolidWorks ensured full range of motion without binding or frame interference prior to fabrication.</p>
     </section>
 
-    <section class="prose reveal">
-      <p class="tag">// TAKEAWAYS</p>
-      <h2>What I learned</h2>
-      <p>[One or two honest sentences about the research experience.]</p>
-    </section>
+<section class="prose reveal">
+  <p class="tag">// DESIGN DECISIONS</p>
+  <h2>Steering &amp; linkage design</h2>
+
+  <div class="design-item">
+    <span class="num">01</span>
+    <h3>Steering Geometry &amp; Ski Scrubbing (Eliminating Ackermann)</h3>
+    <p><span class="lbl">Challenge</span>Standard automotive steering uses Ackermann geometry (angling steering arms inward), which causes wide, flat concrete skis to plow unevenly and scrub speed on snow.</p>
+    <p><span class="lbl">Solution</span>Using kinematic modeling in Linkage, I positioned the tie-rod attachment points toward the outside edge of the skis rather than angling them inward toward the frame. This kept the steering arms and tie rods perpendicular (90°) at neutral, achieving true parallel steering across the turning range.</p>
+  </div>
+
+  <div class="design-item">
+    <span class="num">02</span>
+    <h3>Ski-to-Linkage Mounting Interface</h3>
+    <p><span class="lbl">Challenge</span>Transferring lateral tie-rod loads cleanly into the concrete ski assembly without introducing play, binding, or overly complex custom brackets.</p>
+    <p><span class="lbl">Solution</span>Designed a straightforward mechanical interface using a clevis welded directly to the steel ski mounting plate, allowing reliable rotational articulation at the joint while simplifying fabrication and maintenance.</p>
+  </div>
+
+  <div class="design-item">
+    <span class="num">03</span>
+    <h3>Over-Rotation &amp; Steering Limiter <span class="status">In progress</span></h3>
+    <p><span class="lbl">Challenge</span>Preventing the linkage from over-traveling past its intended turning angle, where bell-cranks can lock up (toggle) or collide with the chassis under heavy snow loads.</p>
+    <p><span class="lbl">Current focus</span>Currently developing a positive mechanical steering limiter (hard stops) to cap maximum ski deflection safely without overloading the linkage joints.</p>
+  </div>
+</section>
 
   </main>
 
