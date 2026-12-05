@@ -47,6 +47,59 @@ My primary objective is to deliver a braking architecture capable of locking all
 </p>
     </section>
 
+
+    <section class="prose reveal">
+      <p class="tag"></p>
+      <h2>Design Process & Technical Work</h2>
+      <p>The braking system converts driver pedal force through a mechanical lever ratio into hydraulic line pressure, clamping the rotors to generate stopping torque at the wheels. To avoid picking parts blindly, I built a spreadsheet calculator in Excel to link pedal effort, vehicle weight transfer, and hydraulic pressure together.
+
+Because wheel-hub clearance is one of the tightest constraints on the car, I started at the wheel end by selecting compact calipers proven on other Baja vehicles, then paired them with matching rotors. Working backward from those caliper piston sizes, I calculated the required hydraulic pressure and evaluated master cylinder bore diameters alongside pedal ratios to ensure we could lock all four wheels without excessive pedal effort or travel. We settled on a dual-master-cylinder setup to meet competition rules, using two calipers up front and a single shared rear caliper to save cost and weight.
+
+Alongside the hydraulic sizing, I calculated forward weight transfer under hard braking to determine how much stopping force the front wheels need compared to the rear—making sure we take advantage of the extra front grip without locking the rear wheel prematurely. Right now, we are coordinating with the drivetrain and ergonomics sub-teams to finalize the rear caliper mounting location and pedal geometry before moving into full SolidWorks assembly integration.</p>
+    </section>
+
+     <section class="reveal">
+      <h2>Gallery</h2>
+      <div class="gallery">
+        <figure>
+          <div class="ph" data-label="Rotor Design">
+            <img src="images/baja_brakes.jpeg" alt="Rotor and hub design"> 
+          </div>
+          <figcaption class="caption">Kinematic simulation in Linkage used to optimize steering ratios and joint angles.</figcaption>
+        </figure>
+        <figure>
+          <div class="ph" data-label="Steering Assembly">
+            <img src="images/steeringAssembly.png" alt="Steering Assembly CAD"> 
+          </div>
+          <figcaption class="caption">Initial 3D CAD assembly of the steering subsystem in SolidWorks, prior to recent kinematic updates in Linkage.</figcaption>
+        </figure>
+        <figure>
+          <div class="ph" data-label="Full Toboggan assembly">
+           <img src="images/tbogAssembly.png" alt="Toboggan Assembly CAD"> 
+          </div>
+          <figcaption class="caption">Early-stage SolidWorks integration of the steering assembly within the toboggan frame (currently being updated to reflect the finalized dual bell-crank geometry modeled in Linkage).</figcaption>
+        </figure>
+      </div>
+    </section>
+
+     <h2>Design Challenges</h2>
+
+  <div class="design-item">
+    <span class="num">01</span>
+    <h3>Parallel Steering Geometry</h3>
+    <p><span class="lbl">Challenge</span>Our initial layout inadvertently introduced anti-Ackermann geometry—turning the outside ski more sharply than the inside ski, the reverse of standard automotive steering. On wide, flat concrete skis, mismatched angles risk plowing and lost speed, so we needed to keep the skis parallel while turning.
+</p>
+    <p><span class="lbl">Solution</span>Welded the ski attachments toward the outside edges of the skis to keep the steering arms perpendicular at neutral. This keeps steering near-parallel up to about 13°, with anti-Ackermann behaviour beyond that, so the system's primary operating range was designed to stay below 13°.
+</p>
+  </div>
+
+  <div class="design-item">
+    <span class="num">02</span>
+    <h3>Modular Steering Limiter <span class="status">In progress</span></h3>
+    <p><span class="lbl">Challenge</span>The steering system needed a limiter to restrict the ski turning angle, both to prevent anti-Ackermann divergence past 13° and avoid mechanical lockup. However, the steering limiter could not be welded permanently onto the main steel superstructure because the steering subsystem is disassembled for shipping and installed on-site at the competition.
+</p>
+    <p><span class="lbl">Current Focus</span>Developing a mechanical limiter, welded to the removable steering assembly, that safely caps ski deflection without complicating competition assembly. 
+  </div>
  <section class="reveal">
       <h2>Gallery</h2>
       <div class="gallery">
@@ -71,18 +124,6 @@ My primary objective is to deliver a braking architecture capable of locking all
       </div>
     </section>
 
-
-    <section class="prose reveal">
-      <p class="tag"></p>
-      <h2>Design Process & Technical Work</h2>
-      <p>The braking system converts driver pedal force through a mechanical lever ratio into hydraulic line pressure, clamping the rotors to generate stopping torque at the wheels. To avoid picking parts blindly, I built a spreadsheet calculator in Excel to link pedal effort, vehicle weight transfer, and hydraulic pressure together.
-
-Because wheel-hub clearance is one of the tightest constraints on the car, I started at the wheel end by selecting compact calipers proven on other Baja vehicles, then paired them with matching rotors. Working backward from those caliper piston sizes, I calculated the required hydraulic pressure and evaluated master cylinder bore diameters alongside pedal ratios to ensure we could lock all four wheels without excessive pedal effort or travel. We settled on a dual-master-cylinder setup to meet competition rules, using two calipers up front and a single shared rear caliper to save cost and weight.
-
-Alongside the hydraulic sizing, I calculated forward weight transfer under hard braking to determine how much stopping force the front wheels need compared to the rear—making sure we take advantage of the extra front grip without locking the rear wheel prematurely. Right now, we are coordinating with the drivetrain and ergonomics sub-teams to finalize the rear caliper mounting location and pedal geometry before moving into full SolidWorks assembly integration.</p>
-    </section>
-
-    
 
   </main>
 
