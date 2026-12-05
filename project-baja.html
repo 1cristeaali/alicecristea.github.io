@@ -47,84 +47,43 @@ My primary objective is to deliver a braking architecture capable of locking all
 </p>
     </section>
 
-    <section class="prose reveal">
-      <p class="tag"></p>
-      <h2>Objective</h2>
-      <p>Develop a reliable hydraulic braking system capable of meeting competition requirements while providing sufficient stopping force under demanding off-road conditions.</p>
-    </section>
-
-    <section class="prose reveal">
-      <p class="tag"></p>
-      <h2>My Contributions</h2>
-      <ul>
-        <li>Lead the development and design of the braking subsystem.</li>
-        <li>Research and evaluate hydraulic braking components, including master cylinders and calipers.</li>
-        <li>Compare component specifications to determine compatibility with the vehicle's existing geometry.</li>
-        <li>Investigate pedal ratio, hydraulic pressure, and brake force distribution.</li>
-        <li>Evaluate braking requirements against competition regulations.</li>
-      </ul>
-    </section>
-
-    <section class="reveal">
-      <p class="tag"></p>
-      <h2>Photos &amp; renders</h2>
+ <section class="reveal">
+      <h2>Gallery</h2>
       <div class="gallery">
         <figure>
-           <div class="ph" data-label="CAD render">
-            <img src="images/baja_brakes.jpg" alt="Baja caliper and brake CAD render">
+          <div class="ph" data-label="Rotor Design">
+            <img src="images/baja_brakes.jpeg" alt="Rotor and hub design"> 
           </div>
-          <figcaption class="caption">Caliper, rotor, and wheel hub configuration.</figcaption>
+          <figcaption class="caption">Kinematic simulation in Linkage used to optimize steering ratios and joint angles.</figcaption>
         </figure>
         <figure>
-          <div class="ph" data-label="Fabrication photo">
-            <!-- <img src="images/baja-weld.jpg" alt="Welding a suspension component"> -->
+          <div class="ph" data-label="Steering Assembly">
+            <img src="images/steeringAssembly.png" alt="Steering Assembly CAD"> 
           </div>
-          <figcaption class="caption">Brake line routing</figcaption>
+          <figcaption class="caption">Initial 3D CAD assembly of the steering subsystem in SolidWorks, prior to recent kinematic updates in Linkage.</figcaption>
+        </figure>
+        <figure>
+          <div class="ph" data-label="Full Toboggan assembly">
+           <img src="images/tbogAssembly.png" alt="Toboggan Assembly CAD"> 
+          </div>
+          <figcaption class="caption">Early-stage SolidWorks integration of the steering assembly within the toboggan frame (currently being updated to reflect the finalized dual bell-crank geometry modeled in Linkage).</figcaption>
         </figure>
       </div>
     </section>
 
-    <section class="prose reveal">
-      <p class="tag"></p>
-      <h2>Design Process</h2>
-      <p>The braking system requires careful consideration of how driver input is translated into braking force at the wheels.</p>
-          <ul>
-        <li>Hydraulic system: Master cylinder sizing, hydraulic pressure, and caliper compatibility.</li>
-        <li>Pedal mechanics: Pedal ratio and driver input force.</li>
-        <li>Brake bias: Distribution of braking force between the front and rear wheels.</li>
-        <li>Weight transfer: Changes in normal force during braking and their effect on tire traction.</li>
-        <li>Packaging: Available space within the wheel assembly and chassis.</li>
-          </ul>
-    </section>
 
     <section class="prose reveal">
       <p class="tag"></p>
-      <h2>Current Progress</h2>
-      <p>The subsystem is under development, with work focused on component selection, design evaluation, and system calculations. Upcoming steps include finalizing the configuration and progressing toward integration and testing.</p>
+      <h2>Design Process & Technical Work</h2>
+      <p>The braking system converts driver pedal force through a mechanical lever ratio into hydraulic line pressure, clamping the rotors to generate stopping torque at the wheels. To avoid picking parts blindly, I built a spreadsheet calculator in Excel to link pedal effort, vehicle weight transfer, and hydraulic pressure together.
+
+Because wheel-hub clearance is one of the tightest constraints on the car, I started at the wheel end by selecting compact calipers proven on other Baja vehicles, then paired them with matching rotors. Working backward from those caliper piston sizes, I calculated the required hydraulic pressure and evaluated master cylinder bore diameters alongside pedal ratios to ensure we could lock all four wheels without excessive pedal effort or travel. We settled on a dual-master-cylinder setup to meet competition rules, using two calipers up front and a single shared rear caliper to save cost and weight.
+
+Alongside the hydraulic sizing, I calculated forward weight transfer under hard braking to determine how much stopping force the front wheels need compared to the rear—making sure we take advantage of the extra front grip without locking the rear wheel prematurely. Right now, we are coordinating with the drivetrain and ergonomics sub-teams to finalize the rear caliper mounting location and pedal geometry before moving into full SolidWorks assembly integration.</p>
     </section>
 
-<section class="prose reveal">
-  <h2>Takeaways</h2>
+    
 
-  <div class="takeaways">
-
-    <div class="takeaway">
-      <h3>Understanding interconnected systems</h3>
-      <p>I learned how different components within a hydraulic braking system work together to produce the desired braking performance. Component selection cannot be considered individually, as changes to one part of the system can influence the performance and compatibility of others.</p>
-    </div>
-
-    <div class="takeaway">
-      <h3>Engineering beyond theoretical calculations</h3>
-      <p>This project helped me understand how theoretical concepts such as hydraulic pressure, pedal ratio, and weight transfer translate into practical design decisions. It reinforced the importance of considering real-world constraints alongside calculations.</p>
-    </div>
-
-    <div class="takeaway">
-      <h3>Balancing performance and practicality</h3>
-      <p>I learned that selecting components involves more than choosing the highest-performing option. Factors such as packaging, compatibility, reliability, and competition requirements all influence the final design.</p>
-    </div>
-
-  </div>
-</section>
   </main>
 
   <div class="proj-nav">
