@@ -22,21 +22,33 @@
 .back:hover { color: var(--accent); }
 
 /* ---------- Key facts box ---------- */
-
 .facts {
-display: grid; gap: 1.5rem;
-grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
-background: var(--bg-2);
-border: 1px solid var(--line); border-left: 3px solid var(--accent);
-padding: 1.5rem;
+  display: grid;
+  gap: 1.5rem;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  background: var(--bg-2);
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--accent);
+  padding: 1.5rem;
+}
+
+.facts-tools {
+  grid-column: 1 / -1;
 }
 
 .facts dt {
-font-family: var(--mono); font-size: 0.7rem; letter-spacing: 0.1em;
-text-transform: uppercase; color: var(--accent-2); margin-bottom: 0.3rem;
+  font-family: var(--mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--accent-2);
+  margin-bottom: 0.3rem;
 }
 
-.facts dd { color: var(--text); font-size: 0.95rem; }
+.facts dd {
+  color: var(--text);
+  font-size: 0.95rem;
+}
 
 /* ---------- Project body ---------- */
 .proj section { padding: 2.5rem 8vw; }
