@@ -31,7 +31,7 @@
     <dl class="facts">
       <div><dt>Team</dt><dd>York University GNCTR</dd></div>
       <div><dt>Role</dt><dd>Steering Lead</dd></div>
-      <div><dt>Tools</dt><dd>SolidWorks, Linkage</dd></div>
+      <div><dt>Tools</dt><dd>SolidWorks (3D CAD & Static FEA), Linkage, Rapid Prototyping (3D Printing), Metal Fabrication, Technical Design & Safety Reports</dd></div>
       <div><dt>Timeline</dt><dd>Feb 2026 – present</dd></div>
     </dl>
   </header>
@@ -82,31 +82,43 @@ Because a concrete toboggan relies on sliding dynamics and wide, flat skis rathe
 
   <div class="design-item">
     <span class="num">01</span>
-    <h3>Steering Geometry &amp; Ski Scrubbing (Eliminating Ackermann)</h3>
-    <p><span class="lbl">Challenge</span>Standard automotive steering uses Ackermann geometry (angling steering arms inward), which causes wide, flat concrete skis to plow unevenly and scrub speed on snow.</p>
-    <p><span class="lbl">Solution</span>Using kinematic modeling in Linkage, I positioned the tie-rod attachment points toward the outside edge of the skis rather than angling them inward toward the frame. This kept the steering arms and tie rods perpendicular (90°) at neutral, achieving true parallel steering across the turning range.</p>
+    <h3>Parallel Steering Geometry</h3>
+    <p><span class="lbl">Challenge</span>Our initial layout inadvertently introduced anti-Ackermann geometry—turning the outside ski more sharply than the inside ski, the reverse of standard automotive steering. On wide, flat concrete skis, mismatched angles risk plowing and lost speed, so we needed to keep the skis parallel while turning.
+</p>
+    <p><span class="lbl">Solution</span>Welded the ski attachments toward the outside edges of the skis to keep the steering arms perpendicular at neutral. This keeps steering near-parallel up to about 13°, with anti-Ackermann behaviour beyond that, so the system's primary operating range was designed to stay below 13°.
+</p>
   </div>
 
   <div class="design-item">
     <span class="num">02</span>
-    <h3>Ski-to-Linkage Mounting Interface</h3>
-    <p><span class="lbl">Challenge</span>Transferring lateral tie-rod loads cleanly into the concrete ski assembly without introducing play, binding, or overly complex custom brackets.</p>
-    <p><span class="lbl">Solution</span>Designed a straightforward mechanical interface using a clevis welded directly to the steel ski mounting plate, allowing reliable rotational articulation at the joint while simplifying fabrication and maintenance.</p>
+    <h3>Modular Steering Limiter <span class="status">In progress</span></h3>
+    <p><span class="lbl">Challenge</span>The steering system needed a limiter to restrict the ski turning angle, both to prevent anti-Ackermann divergence past 13° and avoid mechanical lockup. However, the steering limiter could not be welded permanently onto the main steel superstructure because the steering subsystem is disassembled for shipping and installed on-site at the competition.
+</p>
+    <p><span class="lbl">Current Focus</span>Developing a mechanical limiter, welded to the removable steering assembly, that safely caps ski deflection without complicating competition assembly. 
   </div>
 
   <div class="design-item">
     <span class="num">03</span>
-    <h3>Over-Rotation &amp; Steering Limiter <span class="status">In progress</span></h3>
-    <p><span class="lbl">Challenge</span>Preventing the linkage from over-traveling past its intended turning angle, where bell-cranks can lock up (toggle) or collide with the chassis under heavy snow loads.</p>
-    <p><span class="lbl">Current focus</span>Currently developing a positive mechanical steering limiter (hard stops) to cap maximum ski deflection safely without overloading the linkage joints.</p>
+    <h3>Linkage Fabrication & Clevis Integration</h3>
+    <p><span class="lbl">Challenge</span>Last year's design used plain steel rods, but repeating it would have required welding threaded ends or clevises onto each rod across the dual bell-crank system. We needed easily connected, adjustable links while keeping a weldable surface for the central steering column.
+</p>
+    <p><span class="lbl">Solution</span>Built the tie rods and intermediate links from threaded rod that screws directly into the clevises, allowing fine geometry tuning. Ground the threads off the center of the main steering link to create a clean cylindrical surface for welding on the steering column.</p>
+  </div>
+  
+    <div class="design-item">
+    <span class="num">04</span>
+    <h3>Structural Load Validation via SolidWorks FEA </h3>
+    <p><span class="lbl">Challenge</span>Sizing the linkage rods to withstand peak lateral snow loads and driver steering inputs without bending, while learning finite element analysis (FEA) for the first time.
+</p>
+    <p><span class="lbl">Current Focus</span>Learned SolidWorks static FEA and used it to evaluate stresses and safety factors in the linkage rods and bell-crank pivots, checking component sizing before fabrication.
   </div>
 </section>
 
   </main>
 
   <div class="proj-nav">
-    <a class="btn" href="project-uhpc.html">← Previous: UHPC</a>
-    <a class="btn primary" href="index.html#projects">All projects</a>
+    <a class="btn" href="project-baja.html">← Previous: Brake System Design</a>
+    <a class="btn" href="project-research.html"> Next : UHPC Research</a>
   </div>
 
   <footer>
