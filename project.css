@@ -22,25 +22,20 @@
 .back:hover { color: var(--accent); }
 
 /* ---------- Key facts box ---------- */
-.facts {
-  display: grid; gap: 1.5rem;
-  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
-  background: var(--bg-2);
-  border: 1px solid var(--line); border-left: 3px solid var(--accent);
-  padding: 1.5rem;
-}
 
-/* Give the 3rd item (Tools) twice the width when there's room */
-@media (min-width: 768px) {
-  .facts > div:nth-child(3) {
-    grid-column: span 2;
-  }
+.facts {
+display: grid; gap: 1.5rem;
+grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+background: var(--bg-2);
+border: 1px solid var(--line); border-left: 3px solid var(--accent);
+padding: 1.5rem;
 }
 
 .facts dt {
-  font-family: var(--mono); font-size: 0.7rem; letter-spacing: 0.1em;
-  text-transform: uppercase; color: var(--accent-2); margin-bottom: 0.3rem;
+font-family: var(--mono); font-size: 0.7rem; letter-spacing: 0.1em;
+text-transform: uppercase; color: var(--accent-2); margin-bottom: 0.3rem;
 }
+
 .facts dd { color: var(--text); font-size: 0.95rem; }
 
 /* ---------- Project body ---------- */
