@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Ultra-High Performance Concrete | Alice Cristea</title>
+  <title>Automated Plant Watering System | Alice Cristea</title>
   <meta name="description" content="Mixing and strength-testing Ultra-High Performance Concrete for York's GNCTR design team.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -29,28 +29,25 @@
     <p class="lead">Investigating how variations in ultra-high-performance concrete (UHPC) mixtures behave under extreme thermal exposure.</p>
 
     <dl class="facts">
-      <div><dt>Team</dt><dd>York University Fire Research Team</dd></div>
-      <div><dt>My role</dt><dd>Research assistant</dd></div>
-      <div><dt>Focus</dt><dd>Materials, compressive strength, fire resistance</dd></div>
-      <div><dt>Timeline</dt><dd>May 2026 - present</dd></div>
-      <div class="facts-tools"><dt>Tools</dt><dd>MATLAB, Digital Image Correlation (DIC), LiDAR Data Processing, Concrete Mixing & Mold Fabrication, Experimental Testing</dd></div>
-    </dl>
+      <div><dt>Course:</dt><dd>Modern instrumentation and measurement techniques</dd></div>
+      <div><dt>Timeline</dt><dd>Fall 2026</dd></div>
+      <div class="facts-tools"><dt>Tools</dt><dd> LabVIEW, NI USB-6001 DAQ, Quanser Q8-USB DAQ, Calibration, Moving-Average Filtering    </dl>
   </header>
 
   <main class="proj">
 
     <section class="prose reveal">
       <h2>Overview</h2>
-      <p>Ultra-high-performance concrete (UHPC) is a high-strength, low-permeability cementitious material used in demanding structural applications, though extreme heat can still degrade its mechanical properties and trigger spalling or cracking. Working as an Undergraduate Research Assistant at York University, my primary focus is supporting experimental research on how variations in UHPC mixture composition affect thermal resistance and post-heating behavior across three distinct concrete formulations.
-Alongside the core UHPC study, I also support other active fire-testing projects in the lab. I assist with instrumentation setup and MATLAB data analysis across structural steel and thermal testing campaigns.
+      <p>The project involved developing a soil monitoring system using LabVIEW to measure soil conditions and identify whether readings fall within healthy ranges.
+As part of the team, I worked on integrating soil sensors with laboratory DAQs, converting raw voltage readings into usable measurements, and displaying the results through live waveform charts and status indicators.
 </p>
     </section>
 
    
     <section class="prose reveal">
-      <h2>Experimental Approach & Technical Work</h2>
-      <p>On the UHPC project, the work spans both physical specimen preparation and optical data analysis. I helped build molds, mix, and pour concrete specimens across the three UHPC formulations before subjecting selected samples to controlled fire exposure. To measure how each mixture responds beyond basic visual inspection, I work through the Digital Image Correlation (DIC) processing workflow to track full-field surface displacement and deformation across test images.
-Using MATLAB, I work with research-specific scripts and functions to clean, process, and evaluate experimental measurements so different mixtures can be compared consistently. Outside of the concrete testing, I also helped set up camera hardware for a forest fire research team and used MATLAB to process and analyze LiDAR data for a separate team testing steel beam welds under fire exposure.
+      <h2>System & Signal Workflow</h2>
+      <p>The LabVIEW VI uses a hardware-in-the-loop (HIL) interface to initialize the DAQ and continuously acquire analog signals from the soil moisture and CO₂ sensors. A timed While Loop controls the sampling rate, while analog outputs provide 5 V excitation to the sensors.
+Raw voltage readings are converted into physical measurements using linear calibration equations specific to each sensor. The processed readings are then displayed through numeric indicators and live waveform charts, with fixed reference lines representing target moisture (60) and CO2 (6.5) levels. This allows users to monitor both measurements in real time and identify deviations from the target ranges.
 </p>
     </section>
 
