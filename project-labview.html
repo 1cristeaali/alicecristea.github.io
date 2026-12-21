@@ -53,7 +53,19 @@ Raw voltage readings are converted into physical measurements using linear calib
 
     <section class="prose reveal">
       <h2>Challenges</h2>
-      <p>blah</p>
+  <div class="design-item">
+    <span class="num">01</span>
+    <h3>Missing pH Hardware</h3>
+    <p><span class="lbl">Challenge</span>Our pH sensor kit arrived missing parts, which blocked us from wiring and calibrating the acidity measurement channel as originally planned in our proposal.</p>
+    <p><span class="lbl">Solution</span>Swapped the pH channel for a CO₂ sensor to keep the project on schedule, updating the LabVIEW calibration constants, unit scaling, and target threshold line (6.5) to match the hardware we actually had on hand.</p>
+  </div>
+
+  <div class="design-item">
+    <span class="num">02</span>
+    <h3>Benchtop Portability & Open-Loop Limitations</h3>
+    <p><span class="lbl">Challenge</span>Because the system relies on lab DAQ hardware, an external power supply, and a laptop running LabVIEW, it can't easily be taken into the field—and since it only monitors readings rather than actuating anything, it doesn't automatically correct out-of-range soil conditions.
+    <p><span class="lbl">Solution</span>Scoped the build as a benchtop verification tool for sample testing rather than a field controller, displaying clear numeric readouts and threshold comparisons on the VI so users know immediately what needs manual adjustment.  </div>
+      
     </section>
  <section class="reveal">
       <p class="tag">// GALLERY</p>
